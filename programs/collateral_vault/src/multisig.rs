@@ -185,3 +185,4 @@ pub struct ExecuteMultisigWithdrawal<'info> {
     #[account(mut)]
     pub vault: Account<'info, CollateralVault>,
 }
+
